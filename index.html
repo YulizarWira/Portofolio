@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Muhammad Yulizar Wirananda | Astral Express Portfolio</title>
+  <meta name="description" content="Portofolio bertema Honkai: Star Rail Astral Express milik Muhammad Yulizar Wirananda, mahasiswa Teknologi Informasi Universitas Darma Persada.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main-content" data-i18n="skip.main">Lewati ke konten utama</a>
+
+  <header class="express-header">
+    <div class="container header-inner">
+      <a class="brand-mark" href="#top" aria-label="Muhammad Yulizar Wirananda, kembali ke atas">
+        <svg class="brand-emblem" width="26" height="26" viewBox="0 0 28 28" aria-hidden="true">
+          <polygon points="14,1.5 17.2,10.8 26.5,14 17.2,17.2 14,26.5 10.8,17.2 1.5,14 10.8,10.8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+          <circle cx="14" cy="14" r="2.6" fill="currentColor"/>
+          <circle cx="14" cy="14" r="6.5" fill="none" stroke="currentColor" stroke-width="0.9" stroke-dasharray="2 2"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">Yulizar<span class="brand-surname"> Wirananda</span></span>
+          <span class="brand-route" data-i18n="brand.route">ASTRAL EXPRESS · 2023230003</span>
+        </span>
+      </a>
+
+      <nav class="express-nav" aria-label="Navigasi Gerbong Astral Express">
+        <ul class="nav-list">
+          <li>
+            <a class="nav-link" href="#parlor" data-car="parlor">
+              <span class="nav-code" aria-hidden="true">01</span>
+              <span data-i18n="nav.parlor">Parlor Car</span>
+            </a>
+          </li>
+          <li>
+            <a class="nav-link" href="#archive" data-car="archive">
+              <span class="nav-code" aria-hidden="true">02</span>
+              <span data-i18n="nav.archive">Data Bank</span>
+            </a>
+          </li>
+          <li>
+            <a class="nav-link" href="#engine" data-car="engine">
+              <span class="nav-code" aria-hidden="true">03</span>
+              <span data-i18n="nav.engine">Traces</span>
+            </a>
+          </li>
+          <li>
+            <a class="nav-link" href="#contact" data-car="contact">
+              <span class="nav-code" aria-hidden="true">04</span>
+              <span data-i18n="nav.contact">Telegraph</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="header-controls">
+        <div class="lang-switch" role="group" aria-label="Pilihan bahasa">
+          <button type="button" class="control-btn lang-btn" data-lang-choice="id" aria-pressed="true">ID</button>
+          <button type="button" class="control-btn lang-btn" data-lang-choice="en" aria-pressed="false">EN</button>
+        </div>
+
+        <button type="button" id="theme-toggle" class="control-btn" aria-pressed="false" data-i18n-aria="controls.themeAria">
+          <svg class="btn-icon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="4.5" fill="none" stroke="currentColor" stroke-width="1.8"/>
+            <path d="M12 2.5V5M12 19V21.5M4.9 4.9L6.7 6.7M17.3 17.3L19.1 19.1M2.5 12H5M19 12H21.5M4.9 19.1L6.7 17.3M17.3 6.7L19.1 4.9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+          <span class="control-label" data-i18n="controls.themeLight">Siang</span>
+        </button>
+
+        <button type="button" id="menu-toggle" class="control-btn menu-trigger" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg class="btn-icon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M4 7H20M4 12H20M4 17H20" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+          <span data-i18n="controls.menu">Menu</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="route-progress" aria-hidden="true">
+      <div class="route-progress-bar" id="route-progress-bar">
+        <span class="route-progress-head"></span>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobile-drawer" class="mobile-drawer" hidden>
+    <div class="mobile-drawer-backdrop" data-close-drawer></div>
+    <nav class="mobile-drawer-panel" aria-label="Menu Navigasi Seluler">
+      <div class="mobile-drawer-head">
+        <span class="mobile-drawer-title" data-i18n="drawer.title">Peta Gerbong</span>
+        <button type="button" id="drawer-close" class="control-btn" data-i18n="controls.close">Tutup</button>
+      </div>
+      <ul class="mobile-nav-list">
+        <li><a class="mobile-nav-link" href="#parlor"><span class="nav-code">01</span><span data-i18n="nav.parlor">Parlor Car</span></a></li>
+        <li><a class="mobile-nav-link" href="#archive"><span class="nav-code">02</span><span data-i18n="nav.archive">Data Bank</span></a></li>
+        <li><a class="mobile-nav-link" href="#engine"><span class="nav-code">03</span><span data-i18n="nav.engine">Traces</span></a></li>
+        <li><a class="mobile-nav-link" href="#contact"><span class="nav-code">04</span><span data-i18n="nav.contact">Telegraph</span></a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <main id="main-content">
+    <section id="parlor" class="parlor-section" aria-labelledby="hero-heading">
+      <div class="container parlor-stage">
+        <div class="parlor-copy">
+          <div class="astrolabe-crest" aria-hidden="true">
+            <svg width="72" height="72" viewBox="0 0 72 72">
+              <circle cx="36" cy="36" r="32" fill="none" stroke="currentColor" stroke-width="0.9" stroke-dasharray="3 4"/>
+              <circle cx="36" cy="36" r="22" fill="none" stroke="currentColor" stroke-width="1"/>
+              <path d="M36 2V70M2 36H70" stroke="currentColor" stroke-width="0.7" opacity="0.5"/>
+              <polygon points="36,16 40.5,31.5 56,36 40.5,40.5 36,56 31.5,40.5 16,36 31.5,31.5" fill="none" stroke="currentColor" stroke-width="1.3"/>
+            </svg>
+          </div>
+
+          <p class="car-coordinate">
+            <span class="mono-code">CAR 01</span>
+            <span class="coord-sep" aria-hidden="true">//</span>
+            <span data-i18n="hero.cabin">Parlor Car · Universitas Darma Persada</span>
+          </p>
+
+          <h1 id="hero-heading" class="hero-title">Muhammad Yulizar Wirananda</h1>
+
+          <p class="hero-lead" data-i18n="hero.lead">
+            Mahasiswa Teknologi Informasi yang membangun sistem web dan rangkaian perangkat IoT, dilengkapi pemahaman jaringan, cloud computing, serta eksplorasi mandiri bahasa Go.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn-chamfer-gold" href="#archive" data-i18n="hero.ctaArchive">Masuk ke Data Bank</a>
+            <a class="btn-chamfer-ink" href="https://github.com/YulizarWira" target="_blank" rel="noopener noreferrer" data-i18n="hero.ctaGithub">Buka GitHub</a>
+            <a class="btn-chamfer-outline" href="https://dev.e-perpus.unsada.ac.id/" target="_blank" rel="noopener noreferrer" data-i18n="hero.ctaLive">Web Aktif (KP)</a>
+          </div>
+        </div>
+
+        <figure class="viewport-frame">
+          <div class="viewport-reticles" aria-hidden="true">
+            <span class="reticle tl"></span>
+            <span class="reticle tr"></span>
+            <span class="reticle bl"></span>
+            <span class="reticle br"></span>
+          </div>
+          <div class="viewport-glass">
+            <img
+              src="assets/astral-parlor-hero.jpg"
+              alt="Jendela observasi Parlor Car Astral Express menghadap jalur rel cahaya bintang di angkasa malam"
+              width="1344"
+              height="756"
+              fetchpriority="high"
+              decoding="sync"
+              class="hero-artwork"
+            >
+            <canvas id="starfield-canvas" class="starfield-canvas" aria-hidden="true"></canvas>
+          </div>
+          <figcaption class="viewport-hud">
+            <span class="mono-code" data-i18n="hero.viewportTag">OBSERVATION DECK · PARLOR CAR</span>
+            <button type="button" id="motion-toggle" class="hud-motion-btn" aria-pressed="false">
+              <span class="motion-indicator" aria-hidden="true"></span>
+              <span data-i18n="hero.pauseStars">Jeda Bintang</span>
+            </button>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="container ticket-wrap">
+        <article class="star-rail-ticket" aria-label="Tiket Penumpang Astral Express">
+          <div class="ticket-main">
+            <div class="ticket-top">
+              <div class="ticket-brand">
+                <span class="ticket-eyebrow">STAR RAIL EXPRESS PASS</span>
+                <h2 class="ticket-heading" data-i18n="about.heading">Manifes Penumpang</h2>
+              </div>
+              <div class="ticket-seal">
+                <span class="seal-label" data-i18n="pass.nimTag">NOMOR INDUK</span>
+                <span class="seal-value">2023230003</span>
+              </div>
+            </div>
+
+            <p class="ticket-bio" data-i18n="about.p1">
+              Di perkuliahan jurusan Teknologi Informasi Universitas Darma Persada, fokus utama saya adalah merancang website fungsional dan merakit rangkaian IoT berbasis mikrokontroler serta sensor fisik. Di luar kelas, saya juga mengasah dasar jaringan, cloud computing, dan sedang mempelajari Go (Golang) secara mandiri.
+            </p>
+
+            <dl class="ticket-facts">
+              <div class="ticket-fact">
+                <dt data-i18n="pass.campusLabel">Institusi &amp; Jurusan</dt>
+                <dd data-i18n="pass.campusValue">Teknologi Informasi, Universitas Darma Persada</dd>
+              </div>
+              <div class="ticket-fact">
+                <dt data-i18n="pass.focusLabel">Bidang Favorit</dt>
+                <dd data-i18n="pass.focusValue">Pengembangan Web &amp; Perangkat IoT</dd>
+              </div>
+              <div class="ticket-fact">
+                <dt data-i18n="pass.learningLabel">Eksplorasi Saat Ini</dt>
+                <dd data-i18n="pass.learningValue">Go (Golang) mandiri di luar kelas</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="ticket-stub">
+            <div class="stub-meta">
+              <span class="stub-code">TICKET NO. 2023-2300-03</span>
+              <svg class="stub-barcode" viewBox="0 0 180 34" aria-hidden="true">
+                <rect x="0" y="0" width="3" height="34" fill="currentColor"/>
+                <rect x="6" y="0" width="1.5" height="34" fill="currentColor"/>
+                <rect x="11" y="0" width="4" height="34" fill="currentColor"/>
+                <rect x="19" y="0" width="2" height="34" fill="currentColor"/>
+                <rect x="24" y="0" width="1.5" height="34" fill="currentColor"/>
+                <rect x="29" y="0" width="5" height="34" fill="currentColor"/>
+                <rect x="38" y="0" width="2" height="34" fill="currentColor"/>
+                <rect x="44" y="0" width="3.5" height="34" fill="currentColor"/>
+                <rect x="52" y="0" width="1.5" height="34" fill="currentColor"/>
+                <rect x="57" y="0" width="4" height="34" fill="currentColor"/>
+                <rect x="65" y="0" width="2" height="34" fill="currentColor"/>
+                <rect x="71" y="0" width="5" height="34" fill="currentColor"/>
+                <rect x="80" y="0" width="1.5" height="34" fill="currentColor"/>
+                <rect x="85" y="0" width="3" height="34" fill="currentColor"/>
+                <rect x="92" y="0" width="2" height="34" fill="currentColor"/>
+                <rect x="98" y="0" width="4.5" height="34" fill="currentColor"/>
+                <rect x="107" y="0" width="1.5" height="34" fill="currentColor"/>
+                <rect x="113" y="0" width="3" height="34" fill="currentColor"/>
+                <rect x="120" y="0" width="5" height="34" fill="currentColor"/>
+                <rect x="129" y="0" width="2" height="34" fill="currentColor"/>
+                <rect x="135" y="0" width="1.5" height="34" fill="currentColor"/>
+                <rect x="141" y="0" width="4" height="34" fill="currentColor"/>
+                <rect x="149" y="0" width="2" height="34" fill="currentColor"/>
+                <rect x="155" y="0" width="3.5" height="34" fill="currentColor"/>
+                <rect x="163" y="0" width="1.5" height="34" fill="currentColor"/>
+                <rect x="169" y="0" width="4" height="34" fill="currentColor"/>
+                <rect x="176" y="0" width="3" height="34" fill="currentColor"/>
+              </svg>
+            </div>
+            <div class="stub-actions">
+              <button type="button" class="btn-ticket-primary copy-email-btn" data-copy-email>
+                <span data-i18n="pass.copyEmail">Salin Email</span>
+              </button>
+              <a class="btn-ticket-secondary" href="https://github.com/YulizarWira" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <div class="rail-divider" aria-hidden="true">
+      <span class="rail-line"></span>
+      <span class="rail-star"></span>
+      <span class="rail-line"></span>
+    </div>
+
+    <section id="archive" class="databank-section" aria-labelledby="archive-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="car-tag"><span class="mono-code">CAR 02</span> // <span data-i18n="archive.carName">Data Bank · Star Rail Route</span></p>
+            <h2 id="archive-heading" class="section-title" data-i18n="archive.title">Arsip Stasiun Proyek</h2>
+            <p class="section-subtitle" data-i18n="archive.subtitle">
+              Pilih stasiun di jalur rel untuk menginspeksi tangkapan layar asli, teknologi, serta simulasi sensor perangkat IoT secara langsung.
+            </p>
+          </div>
+
+          <div class="archive-toolbar">
+            <div class="filter-tabs" role="tablist" aria-label="Filter kategori proyek">
+              <button type="button" role="tab" class="filter-tab" data-filter="all" aria-selected="true" data-i18n="filter.all">Semua (5)</button>
+              <button type="button" role="tab" class="filter-tab" data-filter="web" aria-selected="false" data-i18n="filter.web">Web (3)</button>
+              <button type="button" role="tab" class="filter-tab" data-filter="mobile" aria-selected="false" data-i18n="filter.mobile">Mobile (1)</button>
+              <button type="button" role="tab" class="filter-tab" data-filter="iot" aria-selected="false" data-i18n="filter.iot">IoT (1)</button>
+            </div>
+
+            <div class="search-field">
+              <label for="project-search" class="field-label" data-i18n="archive.searchLabel">Cari stasiun atau teknologi</label>
+              <div class="search-input-wrap">
+                <input
+                  type="search"
+                  id="project-search"
+                  class="text-input"
+                  placeholder="Contoh: Laravel, ESP32, Dart..."
+                  data-i18n-placeholder="archive.searchPlaceholder"
+                  autocomplete="off"
+                >
+                <button type="button" id="clear-search" class="clear-btn" hidden data-i18n="archive.clear">Hapus</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="route-map-shell" aria-label="Jalur Stasiun Proyek Astral Express">
+          <div class="route-track-base" aria-hidden="true">
+            <div class="route-track-fill" id="route-track-fill"></div>
+          </div>
+          <div class="route-stations" id="route-stations" role="tablist" aria-label="Pilih stasiun proyek"></div>
+        </div>
+
+        <div class="archive-status-bar" aria-live="polite" id="archive-live-status"></div>
+
+        <div id="archive-loading" class="state-panel" hidden>
+          <p class="state-title" data-i18n="archive.loadingTitle">Menyelaraskan koordinat Data Bank...</p>
+          <p class="state-desc" data-i18n="archive.loadingDesc">Memuat arsip stasiun yang sesuai dengan filter Anda.</p>
+        </div>
+
+        <div id="archive-empty" class="state-panel" hidden>
+          <h3 class="state-title" data-i18n="archive.emptyTitle">Tidak ada stasiun yang cocok</h3>
+          <p class="state-desc" id="archive-empty-reason"></p>
+          <button type="button" id="reset-filters-btn" class="btn-chamfer-gold" data-i18n="archive.resetBtn">Tampilkan Semua Stasiun</button>
+        </div>
+
+        <div id="archive-error" class="state-panel state-error" hidden>
+          <h3 class="state-title" data-i18n="archive.errorTitle">Gagal memuat pratinjau media</h3>
+          <p class="state-desc" data-i18n="archive.errorDesc">Satu atau lebih file tangkapan layar tidak ditemukan di folder assets/projects. Pastikan folder assets ikut tersalin utuh.</p>
+        </div>
+
+        <div id="databank-stage" class="databank-stage">
+          <div class="stage-monitor" id="stage-monitor"></div>
+          <aside class="stage-dossier" id="stage-dossier" aria-live="polite"></aside>
+        </div>
+
+        <div class="manifest-index-wrap">
+          <p class="manifest-index-label" data-i18n="archive.indexLabel">Indeks Cepat Seluruh Stasiun</p>
+          <div id="station-index-grid" class="station-index-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="rail-divider" aria-hidden="true">
+      <span class="rail-line"></span>
+      <span class="rail-star"></span>
+      <span class="rail-line"></span>
+    </div>
+
+    <section id="engine" class="traces-section" aria-labelledby="engine-heading">
+      <div class="container">
+        <div class="traces-head">
+          <p class="car-tag"><span class="mono-code">CAR 03</span> // <span data-i18n="engine.carName">Engine Room · Character Traces</span></p>
+          <h2 id="engine-heading" class="section-title" data-i18n="engine.title">Pohon Keahlian &amp; Bahasa</h2>
+          <p class="section-subtitle" data-i18n="engine.subtitle">
+            Pilih setiap simpul Trace untuk melihat peran bahasa pemrograman, bidang pendukung, dan lompat langsung ke proyek terkait di Data Bank.
+          </p>
+        </div>
+
+        <div class="traces-layout">
+          <div class="trace-tree" aria-label="Peta Simpul Keahlian">
+            <div class="trace-core">
+              <span class="trace-core-ring" aria-hidden="true"></span>
+              <span class="mono-code">CORE PATH</span>
+              <strong>Web &amp; IoT</strong>
+              <span class="trace-core-sub">TI · Unsada</span>
+            </div>
+
+            <div class="trace-branches">
+              <div class="trace-branch">
+                <span class="branch-heading" data-i18n="traces.branchWeb">Jalur Web</span>
+                <div class="branch-nodes">
+                  <button type="button" class="trace-node is-selected" data-tech-key="laravel" aria-pressed="true">
+                    <span class="node-code">01</span>
+                    <span class="node-label">Laravel + PHP</span>
+                  </button>
+                  <button type="button" class="trace-node" data-tech-key="javascript" aria-pressed="false">
+                    <span class="node-code">02</span>
+                    <span class="node-label">JS · HTML · CSS</span>
+                  </button>
+                </div>
+              </div>
+
+              <div class="trace-branch">
+                <span class="branch-heading" data-i18n="traces.branchHardware">Jalur Perangkat IoT</span>
+                <div class="branch-nodes">
+                  <button type="button" class="trace-node" data-tech-key="c" aria-pressed="false">
+                    <span class="node-code">03</span>
+                    <span class="node-label">C / C++ · ESP32</span>
+                  </button>
+                </div>
+              </div>
+
+              <div class="trace-branch">
+                <span class="branch-heading" data-i18n="traces.branchCore">Jalur Mobile &amp; Fondasi</span>
+                <div class="branch-nodes">
+                  <button type="button" class="trace-node" data-tech-key="dart" aria-pressed="false">
+                    <span class="node-code">04</span>
+                    <span class="node-label">Dart</span>
+                  </button>
+                  <button type="button" class="trace-node" data-tech-key="python" aria-pressed="false">
+                    <span class="node-code">05</span>
+                    <span class="node-label">Python</span>
+                  </button>
+                  <button type="button" class="trace-node" data-tech-key="java" aria-pressed="false">
+                    <span class="node-code">06</span>
+                    <span class="node-label">Java</span>
+                  </button>
+                </div>
+              </div>
+
+              <div class="trace-branch">
+                <span class="branch-heading" data-i18n="traces.branchFrontier">Eksplorasi &amp; Pendukung</span>
+                <div class="branch-nodes">
+                  <button type="button" class="trace-node" data-tech-key="golang" aria-pressed="false">
+                    <span class="node-code">07</span>
+                    <span class="node-label" id="trace-go-label">Go (Mandiri)</span>
+                  </button>
+                  <button type="button" class="trace-node" data-tech-key="netcloud" aria-pressed="false">
+                    <span class="node-code">08</span>
+                    <span class="node-label" id="trace-net-label">Jaringan &amp; Cloud</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <aside class="trace-dossier" id="stack-detail-panel" aria-live="polite">
+            <div class="dossier-top-rule">
+              <span class="mono-code-ink" id="stack-detail-tag"></span>
+              <span class="mono-code-ink" id="stack-detail-index">TRACE 01</span>
+            </div>
+            <h3 class="trace-dossier-title" id="stack-detail-title"></h3>
+            <p class="trace-dossier-desc" id="stack-detail-desc"></p>
+            <div id="stack-detail-links" class="dossier-actions"></div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <div class="rail-divider" aria-hidden="true">
+      <span class="rail-line"></span>
+      <span class="rail-star"></span>
+      <span class="rail-line"></span>
+    </div>
+
+    <section id="contact" class="contact-section" aria-labelledby="contact-heading">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <p class="car-tag"><span class="mono-code">CAR 04</span> // <span data-i18n="contact.carName">Conductor's Telegraph</span></p>
+          <h2 id="contact-heading" class="section-title" data-i18n="contact.title">Kirim Transmisi</h2>
+          <p class="section-subtitle" data-i18n="contact.subtitle">
+            Terbuka untuk diskusi pengembangan web, eksperimen rangkaian IoT, kerja praktik, atau kolaborasi kampus.
+          </p>
+
+          <dl class="channel-list">
+            <div class="channel-row">
+              <dt data-i18n="contact.emailLabel">Email</dt>
+              <dd>
+                <a href="mailto:yulisaranda12@gmail.com" class="inline-link">yulisaranda12@gmail.com</a>
+                <button type="button" class="btn-inline copy-email-btn" data-copy-email data-i18n="contact.copyShort">Salin</button>
+              </dd>
+            </div>
+            <div class="channel-row">
+              <dt>GitHub</dt>
+              <dd>
+                <a href="https://github.com/YulizarWira" target="_blank" rel="noopener noreferrer" class="inline-link">github.com/YulizarWira</a>
+              </dd>
+            </div>
+            <div class="channel-row">
+              <dt data-i18n="contact.liveLabel">Web Sedang Aktif</dt>
+              <dd>
+                <a href="https://dev.e-perpus.unsada.ac.id/" target="_blank" rel="noopener noreferrer" class="inline-link">dev.e-perpus.unsada.ac.id</a>
+              </dd>
+            </div>
+          </dl>
+
+          <p class="static-note" data-i18n="contact.staticNote">
+            Portofolio ini berjalan 100% statis (HTML, CSS, dan JavaScript tanpa backend). Formulir di samping menyiapkan tautan aplikasi email Anda atau menyalin teks pesan siap kirim.
+          </p>
+        </div>
+
+        <form id="dispatch-form" class="telegraph-slip" novalidate>
+          <div class="slip-head">
+            <span class="mono-code-ink">DISPATCH SLIP · CAR 04</span>
+            <h3 class="slip-title" data-i18n="form.title">Formulir Pesan</h3>
+          </div>
+
+          <div class="form-field">
+            <label for="sender-name" class="field-label-ink" data-i18n="form.nameLabel">Nama</label>
+            <input type="text" id="sender-name" name="name" class="slip-input" placeholder="Nama Anda" data-i18n-placeholder="form.namePlaceholder" required autocomplete="name">
+            <p class="field-error-ink" id="error-name" hidden></p>
+          </div>
+
+          <div class="form-field">
+            <label for="sender-email" class="field-label-ink" data-i18n="form.emailLabel">Email</label>
+            <input type="email" id="sender-email" name="email" class="slip-input" placeholder="email@example.com" required autocomplete="email">
+            <p class="field-error-ink" id="error-email" hidden></p>
+          </div>
+
+          <div class="form-field">
+            <label for="sender-subject" class="field-label-ink" data-i18n="form.subjectLabel">Subjek</label>
+            <input type="text" id="sender-subject" name="subject" class="slip-input" placeholder="Diskusi proyek atau kolaborasi" data-i18n-placeholder="form.subjectPlaceholder" required>
+            <p class="field-error-ink" id="error-subject" hidden></p>
+          </div>
+
+          <div class="form-field">
+            <label for="sender-message" class="field-label-ink" data-i18n="form.messageLabel">Pesan</label>
+            <textarea id="sender-message" name="message" rows="4" class="slip-input textarea-input" placeholder="Tulis pesan Anda di sini..." data-i18n-placeholder="form.messagePlaceholder" required></textarea>
+            <p class="field-error-ink" id="error-message" hidden></p>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn-ticket-primary" data-i18n="form.submit">Siapkan Pengiriman Email</button>
+          </div>
+
+          <div id="dispatch-result" class="dispatch-result" hidden aria-live="polite">
+            <p class="dispatch-result-title" data-i18n="form.readyTitle">Draf transmisi siap dikirim</p>
+            <p class="dispatch-result-text" data-i18n="form.readyDesc">Buka aplikasi email Anda melalui tombol di bawah atau salin teks pesan secara langsung.</p>
+            <div class="dispatch-result-actions">
+              <a id="dispatch-mailto-link" class="btn-ticket-primary" href="mailto:yulisaranda12@gmail.com" data-i18n="form.openMail">Buka Aplikasi Email</a>
+              <button type="button" id="copy-dispatch-btn" class="btn-ticket-secondary" data-i18n="form.copyMessage">Salin Teks Pesan</button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="express-footer">
+    <div class="container footer-inner">
+      <p class="footer-identity">
+        <strong>Muhammad Yulizar Wirananda</strong> · NIM 2023230003 · <span data-i18n="footer.campus">Teknologi Informasi, Universitas Darma Persada</span>
+      </p>
+      <div class="footer-links">
+        <a href="https://github.com/YulizarWira" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://dev.e-perpus.unsada.ac.id/" target="_blank" rel="noopener noreferrer">e-Perpus (KP)</a>
+        <a href="mailto:yulisaranda12@gmail.com">Email</a>
+        <a href="#top" data-i18n="footer.backTop">Kembali ke atas</a>
+      </div>
+    </div>
+  </footer>
+
+  <dialog id="project-modal" class="dossier-modal" aria-labelledby="modal-title">
+    <div class="modal-shell">
+      <div class="modal-header">
+        <div>
+          <p class="mono-code" id="modal-entry"></p>
+          <h2 id="modal-title" class="modal-title"></h2>
+        </div>
+        <button type="button" id="modal-close" class="control-btn" data-i18n="controls.close">Tutup</button>
+      </div>
+      <div class="modal-body" id="modal-body"></div>
+    </div>
+  </dialog>
+
+  <div id="toast-region" class="toast-region" role="status" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>
