@@ -50,7 +50,7 @@
       'archive.emptyTitle': 'Tidak ada stasiun yang cocok',
       'archive.resetBtn': 'Tampilkan Semua Stasiun',
       'archive.errorTitle': 'Gagal memuat pratinjau media',
-      'archive.errorDesc': 'Satu atau lebih file tangkapan layar tidak ditemukan di folder assets/projects. Pastikan folder assets ikut tersalin utuh.',
+      'archive.errorDesc': 'Satu atau lebih file gambar tangkapan layar tidak ditemukan di folder yang sama dengan index.html. Pastikan semua file gambar ikut tersalin.',
       'archive.indexLabel': 'Indeks Cepat Seluruh Stasiun',
       'engine.carName': 'Engine Room · Character Traces',
       'engine.title': 'Pohon Keahlian & Bahasa',
@@ -128,7 +128,7 @@
       'archive.emptyTitle': 'No matching stations found',
       'archive.resetBtn': 'Show All Stations',
       'archive.errorTitle': 'Could not load media preview',
-      'archive.errorDesc': 'One or more screenshot files are missing in assets/projects. Verify that the assets folder is intact.',
+      'archive.errorDesc': 'One or more screenshot image files are missing in the same folder as index.html. Verify that all image files are present.',
       'archive.indexLabel': 'Quick Index of All Stations',
       'engine.carName': 'Engine Room · Character Traces',
       'engine.title': 'Skills & Language Traces',
@@ -178,35 +178,35 @@
       },
       shots: [
         {
-          src: 'assets/projects/perpustakaan-katalog.png',
+          src: 'perpustakaan-katalog.png',
           width: 1917,
           height: 871,
           short: { id: 'Katalog', en: 'Catalog' },
           caption: { id: 'Katalog Buku & Tombol Booking', en: 'Book Catalog & Booking Action' },
         },
         {
-          src: 'assets/projects/perpustakaan-member.png',
+          src: 'perpustakaan-member.png',
           width: 1917,
           height: 862,
           short: { id: 'Member', en: 'Member' },
           caption: { id: 'Dashboard Member (Daftar Buku, Users, Riwayat)', en: 'Member Dashboard (Books, Users, Loan History)' },
         },
         {
-          src: 'assets/projects/perpustakaan-riwayat.png',
+          src: 'perpustakaan-riwayat.png',
           width: 1917,
           height: 863,
           short: { id: 'Riwayat', en: 'History' },
           caption: { id: 'Tabel Riwayat Peminjaman & Status Pengembalian', en: 'Borrowing History & Return Status Table' },
         },
         {
-          src: 'assets/projects/perpustakaan-admin.png',
+          src: 'perpustakaan-admin.png',
           width: 1917,
           height: 867,
           short: { id: 'Admin', en: 'Admin' },
           caption: { id: 'Dashboard Admin Perpustakaan', en: 'Library Admin Dashboard' },
         },
         {
-          src: 'assets/projects/perpustakaan-kelola.png',
+          src: 'perpustakaan-kelola.png',
           width: 1917,
           height: 871,
           short: { id: 'Kelola Buku', en: 'Manage Books' },
@@ -247,7 +247,7 @@
       },
       shots: [
         {
-          src: 'assets/projects/siswarga-landing.png',
+          src: 'siswarga-landing.png',
           width: 1917,
           height: 870,
           short: { id: 'Halaman Utama', en: 'Landing' },
@@ -270,7 +270,7 @@
       },
       shots: [
         {
-          src: 'assets/projects/iot-kebakaran.png',
+          src: 'iot-kebakaran.png',
           width: 952,
           height: 778,
           short: { id: 'Skema Rangkaian', en: 'Circuit Diagram' },
